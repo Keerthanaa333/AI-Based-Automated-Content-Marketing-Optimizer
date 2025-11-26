@@ -1,0 +1,30 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+venv/
+env/
+.venv/
+
+# Secrets
+.env
+.env.local
+credentials/
+credentials/*.json
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+
+dist/
+build/
+*.egg-info/
+
+.streamlit/
